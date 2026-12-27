@@ -7,10 +7,10 @@ treatment and care advice. Built as a graduation project.
 - Developed the Flutter mobile application
 - Integrated the app with the backend REST API
 
-The backend (ASP.NET Core 8 + Gemini AI) was developed by [fayez mohamed fayez ]
+The backend (ASP.NET Core 8 + Gemini AI) was developed by fayez mohamed fayez 
 and is not included in this repository.
 
-## Features
+
 ## Features
 - 🏡 **My Garden:** the home screen shows your saved plants, each with its own profile.
 - 📷 **Disease detection:** take or upload a photo of a sick plant and analyze it to identify the disease.
@@ -18,7 +18,7 @@ and is not included in this repository.
 - 💧 **Care schedule:** watering and fertilizing dates, light exposure info, and care tips for each plant.
 - 📅 **Treatment plan:** a treatment schedule alongside each plant's profile.
 
-## Screenshots
+
 ## Screenshots
 <p>
   <img src="screenshot/home.png" width="200">
@@ -35,8 +35,10 @@ and is not included in this repository.
 Flutter · Dart · REST API
 
 ## Run Locally
+```bash
 flutter pub get
 flutter run
+```
 
 > Note: the backend server is no longer online, so features that
 > depend on it will not work.
